@@ -1,0 +1,274 @@
+:root{
+    --SoftPink:#F7D6D0;
+    --BlushPink:#E8AFA3;
+    --OffWhite:#FAF9F7;
+    --Nude:#EDE0D4;
+    --SoftBlack:#2B2B2B;
+}
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:  80px;;
+  font-style: normal;
+}
+body{
+  font-family:"Inter", sans-serif; 
+  font-optical-sizing: auto;
+  font-weight:  80px;;
+  font-style: normal;
+}
+/* navbar  */
+.navbar-bg{
+  background: var(--Nude);
+}
+.book-btn{
+  background-color: palevioletred;
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 20px;
+  color: var(--OffWhite);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.navbar .book-btn {
+  margin-top: 0;
+}
+.book-btn:hover {
+  background-color: var(--BlushPink);
+  color: var(--SoftBlack);
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+/* hero */
+.carousel-img {
+  background: url('../nailpics/about\ banne.jpg') no-repeat center/cover;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.text-carousel {
+  position: relative;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color:var(--OffWhite);
+  font-family: "serif" ;
+  width: 100%;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.carousel-book-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 1rem 1.4rem;
+  font-size: 1rem;
+  line-height: 1.2;
+  background: palevioletred;
+  color: var(--OffWhite);
+  border-radius: 36px;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  border: none;
+}
+
+.carousel-book-btn:hover {
+  background: var(--BlushPink);
+  color: var(--SoftBlack);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+.view-bg{
+    background: var(--OffWhite);
+    min-height: 50vh;
+}
+.safety-bg{
+    background: var(--Nude);
+    min-height: 70vh;
+}
+.carousel-2{
+    background: url('../nailpics/Manicure\ and\ pedicure.jpg') no-repeat center/cover;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.text-carousel-2{
+    position: relative;
+  font-size: clamp(5rem, 5vw, 3.5rem);
+  color:var(--OffWhite);
+  font-family: "serif" ;
+  width: 100%;
+  text-align: center;
+  top: 10%;
+}
+
+.address-section {
+  background: rgba(255, 255, 255, 0.95);
+}
+.address-copy {
+  background: #fff;
+  border: 1px solid rgba(216, 193, 188, 0.35);
+}
+.section-title {
+  font-family: serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+  color: var(--SoftBlack);
+}
+.section-subtitle {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #5a5a5a;
+}
+.address-details p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--SoftBlack);
+  margin-bottom: 0.75rem;
+}
+.social-links {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.social-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--BlushPink);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+.social-link:hover {
+  transform: translateY(-2px);
+  background: var(--SoftPink);
+}
+.map-wrapper {
+  min-height: 430px;
+}
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 991px) {
+  .address-copy,
+  .map-wrapper {
+    border-radius: 18px;
+  }
+}
+
+@media (max-width: 767px) {
+  .address-section {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+  .section-title {
+    font-size: 2.3rem;
+  }
+  .map-wrapper {
+    min-height: 300px;
+  }
+}
+
+
+/* footer */
+footer {
+  background: #222;
+  color: #fafafa;
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+footer .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+footer .content .logo {
+  font-size: 40px;
+  text-align: center;
+}
+footer .content p {
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+}
+footer .content .sm,
+footer .content .links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+}
+footer .content .links {
+  flex-wrap: wrap;
+}
+footer .content .sm li {
+  margin: 15px;
+}
+footer .content .links li {
+  margin: 0 12px;
+  margin-bottom: 10px;
+}
+footer .content .links li a,
+footer .content .sm li a {
+  color: #fafafa;
+  transition: 0.3s ease;
+}
+footer .content .sm li a {
+  font-size: 25px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+}
+footer .content .sm li a:hover {
+  background: #fafafa;
+  color: #222;
+  border-radius: 10px;
+}
+footer .content .links li a:hover {
+  opacity: 0.5;
+}
+footer .copyright {
+  text-align: center;
+  padding-top: 20px;
+  width: 100%;
+  border-top: 1px solid #555;
+}
+@media screen and (max-width: 500px) {
+  footer {
+    width: 100%;
+  }
+  footer .content .logo {
+    font-size: 30px;
+  }
+  footer .content p {
+    padding: 15px;
+  }
+  footer .content .sm li a {
+    padding: 5px;
+  }
+}
+.href{
+  text-decoration: none;
+}
+.service-bg{
+  background: var(--SoftPink);
+  min-height: 50vh;
+}
